@@ -119,5 +119,4 @@ The system stores all student records, academic history, skills portfolio, insti
 
 ### Option B: Standalone Browser Mode
 Double-click [`index.html`](file:///c:/Users/Windows%2010/OneDrive/Desktop/student%20performance/index.html) directly to open the site in your browser. (The app will automatically sync with SQLite whenever the server is started).
-# student---performance
-student performance prediction system-mini project
+
